@@ -1,0 +1,96 @@
+{
+  "Cluster_0": {
+    "cluster_summary": {
+      "size": 38,
+      "health_score": 3.736842105263158,
+      "aging": 8.894736842105264,
+      "broken_rate": 0.10526315789473684,
+      "lost_rate": 0.0,
+      "available_rate": 0.9210526315789473
+    },
+    "recommendations": [
+      "\u2705 KONDISI BAIK: Pertahankan maintenance rutin",
+      "\u23f0 Asset sudah tua, pertimbangkan program replacement",
+      "\ud83d\udcca Lakukan cost-benefit analysis untuk upgrade"
+    ]
+  },
+  "Cluster_1": {
+    "cluster_summary": {
+      "size": 74,
+      "health_score": 3.054054054054054,
+      "aging": 16.7972972972973,
+      "broken_rate": 0.32432432432432434,
+      "lost_rate": 0.0,
+      "available_rate": 0.6891891891891891
+    },
+    "recommendations": [
+      "\u26a0\ufe0f PRIORITAS SEDANG: Monitor kondisi secara berkala",
+      "\ud83d\udd27 Implementasi maintenance terjadwal",
+      "\u23f0 Asset sudah tua, pertimbangkan program replacement",
+      "\ud83d\udcca Lakukan cost-benefit analysis untuk upgrade",
+      "\ud83d\udd27 Tingkatkan frekuensi maintenance",
+      "\ud83d\udc68\u200d\ud83d\udd27 Training tambahan untuk operator"
+    ]
+  },
+  "Cluster_2": {
+    "cluster_summary": {
+      "size": 26,
+      "health_score": 3.8846153846153846,
+      "aging": 7.038461538461538,
+      "broken_rate": 0.038461538461538464,
+      "lost_rate": 0.0,
+      "available_rate": 0.9615384615384616
+    },
+    "recommendations": [
+      "\u2705 KONDISI BAIK: Pertahankan maintenance rutin",
+      "\u23f0 Asset sudah tua, pertimbangkan program replacement",
+      "\ud83d\udcca Lakukan cost-benefit analysis untuk upgrade"
+    ]
+  },
+  "Cluster_3": {
+    "cluster_summary": {
+      "size": 37,
+      "health_score": 3.8378378378378377,
+      "aging": 23.054054054054053,
+      "broken_rate": 0.05405405405405406,
+      "lost_rate": 0.0,
+      "available_rate": 0.9459459459459459
+    },
+    "recommendations": [
+      "\u2705 KONDISI BAIK: Pertahankan maintenance rutin",
+      "\u23f0 Asset sudah tua, pertimbangkan program replacement",
+      "\ud83d\udcca Lakukan cost-benefit analysis untuk upgrade"
+    ]
+  },
+  "Cluster_4": {
+    "cluster_summary": {
+      "size": 16,
+      "health_score": 4.0,
+      "aging": 4.75,
+      "broken_rate": 0.0,
+      "lost_rate": 0.0,
+      "available_rate": 1.0
+    },
+    "recommendations": [
+      "\u2705 KONDISI BAIK: Pertahankan maintenance rutin"
+    ]
+  },
+  "Cluster_5": {
+    "cluster_summary": {
+      "size": 6,
+      "health_score": 3.0,
+      "aging": 13.5,
+      "broken_rate": 0.3333333333333333,
+      "lost_rate": 0.0,
+      "available_rate": 0.6666666666666666
+    },
+    "recommendations": [
+      "\u26a0\ufe0f PRIORITAS SEDANG: Monitor kondisi secara berkala",
+      "\ud83d\udd27 Implementasi maintenance terjadwal",
+      "\u23f0 Asset sudah tua, pertimbangkan program replacement",
+      "\ud83d\udcca Lakukan cost-benefit analysis untuk upgrade",
+      "\ud83d\udd27 Tingkatkan frekuensi maintenance",
+      "\ud83d\udc68\u200d\ud83d\udd27 Training tambahan untuk operator"
+    ]
+  }
+}
